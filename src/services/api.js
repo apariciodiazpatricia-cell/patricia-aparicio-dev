@@ -95,60 +95,106 @@ function getLocalSmartResponse(message, cvText = '') {
   if (q.includes('quién es') || q.includes('quien es') || q.includes('sobre patri') || q.includes('present') || q.includes('perfil') || q.includes('hola') || q.includes('buenas')) {
     return `¡Hola! Soy **Patri AI**, asistente oficial de **Patri Aparicio** (Patricia Aparicio Díaz).
 
-Patri es **Frontend Developer Junior** especializada en **React**, JavaScript moderno, **Testing automatizado (Vitest & React Testing Library)**, diseño en **Figma & Stitch** y consumo de APIs REST. Actualmente se encuentra cursando un **bootcamp intensivo de más de 600 horas** para convertirse en **Full Stack en breve**.
+Patri es **Full Stack Developer con IA**, especializada en construir aplicaciones web end-to-end con **React/Next.js**, **Node.js**, **Python/FastAPI** e integración de **inteligencia artificial** (Google Gemini).
 
-¿Qué te gustaría descubrir sobre su perfil o sus proyectos?`;
+¿Te gustaría descubrir sus proyectos, su stack o su disponibilidad?`;
   }
 
   if (q.includes('tecnolog') || q.includes('stack') || q.includes('lenguaje') || q.includes('herramienta') || q.includes('testing') || q.includes('test')) {
-    return `**Stack Tecnológico Principal de Patri:**
+    return `**Stack Tecnológico de Patri:**
 
-- ⚛️ **Frontend**: React (18/19), JavaScript (ES6+), React Router, Vite.
-- 🧪 **Testing & QA**: Vitest, React Testing Library, Jest, Component & Unit Testing.
-- 🎨 **Estilos & UI/UX**: Tailwind CSS, Modern CSS, Responsive Design, diseño con Figma y Stitch.
-- 🌐 **Backend & APIs**: Node.js, Express, PostgreSQL, REST APIs, OpenWeather API, Google Gemini 2.5 Flash API.
-- 🛠️ **DevOps & Control**: Git, GitHub, Vercel, Render.`;
+- **Frontend**: React (18/19), Next.js (App Router), JavaScript (ES6+), TypeScript, Tailwind CSS.
+- **Backend & APIs**: Node.js, Express, Python, FastAPI, REST APIs, JWT/Auth.
+- **Datos**: PostgreSQL, SQL, SQLAlchemy, Alembic.
+- **IA**: Google Gemini 2.5 Flash API (asistentes y flujos conversacionales).
+- **Testing & QA**: Vitest, React Testing Library, Jest, Pytest.
+- **Herramientas**: Git, GitHub, Vercel, Figma, Stitch.`;
   }
 
   if (q.includes('proyecto') || q.includes('portfolio') || q.includes('trabajos') || q.includes('desarroll')) {
-    return `Patri ha desarrollado 4 proyectos clave en su portfolio:
+    return `Patri ha desarrollado 6 proyectos clave:
 
-1. 🏆 **WORLD CUP 2026**: App deportiva en tiempo real con estadísticas y filtros dinámicos.
-2. 🏡 **HABITATCODE**: Plataforma inmobiliaria estudiantil con diseño Figma y UX adaptativo.
-3. ⚡ **VALHALLA DEL CHATARRERO**: E-commerce temático con integración meteorológica en vivo.
-4. 🕹️ **LA BUHARDILLA RETRO**: E-commerce vintage (60s, 70s, 80s) con API propia CRUD (artículos/usuarios) y Meteo API en vivo.
+1. **PLUXEE EMPLOYEE BENEFITS**: Proyecto pedagógico más reciente, desarrollado en equipo en un entorno laboral real (colaboración con Pluxee, briefing de cliente). Full stack con React + FastAPI + PostgreSQL.
+2. **SINTAXIS & COMPÁS**: Plataforma podcast con Next.js 16, TypeScript y reproductor de audio nativo.
+3. **WORLD CUP 2026**: App deportiva en tiempo real con estadísticas y filtros dinámicos.
+4. **HABITATCODE**: Plataforma inmobiliaria estudiantil con diseño Figma y UX adaptativo.
+5. **VALHALLA DEL CHATARRERO**: E-commerce temático con integración meteorológica en vivo.
+6. **LA BUHARDILLA RETRO**: E-commerce vintage con API propia CRUD y Meteo API en vivo.
 
-¡Puedes explorarlos con vídeos y enlaces en la sección **Proyectos**!`;
+Puedes explorarlos en la sección **Proyectos**.`;
   }
 
-  if (q.includes('react')) {
-    return `Patri tiene una sólida especialización en **React**:
-- Arquitectura de componentes reutilizables y limpios.
-- Hooks avanzados (\`useState\`, \`useEffect\`, \`useContext\`, custom hooks).
-- Navegación fluida y rutas dinámicas con **React Router**.
-- Integración de APIs externas en tiempo real y optimización de rendimiento.`;
+  if (q.includes('experiencia laboral') || q.includes('trabajo anterior') || q.includes('empresa') || q.includes('puesto') || q.includes('digital web works') || (q.includes('experiencia') && q.includes('laboral'))) {
+    return `**Experiencia laboral de Patri Aparicio:**
+
+- **Desarrolladora Frontend (Septiembre 2026 - Actualidad) · Digital Web Works (Sevilla)**
+  - Desarrollo de aplicaciones web con React, JavaScript, HTML5 y CSS3.
+  - Creación de interfaces responsive y componentes reutilizables.
+  - Desarrollo de soluciones digitales adaptadas a necesidades de negocio.
+  - Gestión de versiones con Git/GitHub y mantenimiento de aplicaciones web.
+
+- **Trayectoria previa (+20 años en atención al cliente / coordinación / gestión operativa)**
+  - Sólida orientación al usuario, comunicación, resolución de problemas y trabajo en equipo.
+
+También destaca su proyecto pedagógico más reciente en entorno laboral real: **Pluxee Employee Benefits** (Factoría F5 + colaboración con Pluxee).`;
   }
 
-  if (q.includes('ia') || q.includes('inteligencia artificial') || q.includes('gemini')) {
-    return `Patri diseña e implementa integraciones completas con **Google Gemini 2.5 Flash API** mediante la librería oficial \`@google/genai\`, configurando asistentes conversacionales contextuales con system prompts personalizados, inyección de datos dinámicos y sincronización directa de su CV profesional.`;
+  if (q.includes('backend') || q.includes('api') || q.includes('fastapi') || q.includes('python') || q.includes('sql') || q.includes('base de datos')) {
+    return `Patri trabaja backend con enfoque de producto real:
+
+- **Node.js + Express**: APIs REST y servicios web.
+- **Python + FastAPI**: backend del proyecto Pluxee (JWT, roles, reglas de negocio, endpoints REST).
+- **Datos**: PostgreSQL, SQL, SQLAlchemy, Alembic.
+- **Calidad**: Pytest y documentación con Swagger.
+
+Su proyecto más representativo aquí es **Pluxee Employee Benefits**, desarrollado en equipo en un entorno laboral real (colaboración con Pluxee).`;
   }
 
+  if (q.includes('react') || q.includes('next')) {
+    return `Patri tiene sólida experiencia en **React y Next.js**:
+- Componentes reutilizables y arquitectura limpia.
+- Hooks, estado y rutas dinámicas.
+- Next.js 16 con App Router y TypeScript (proyecto Sintaxis & Compás).
+- Integración de APIs, IA y diseño responsive de alta fidelidad.`;
+  }
+
+  if (q.includes('ia') || q.includes('inteligencia artificial') || q.includes('gemini') || q.includes('ai') || q.includes('chatgpt') || q.includes('lovable') || q.includes('stitch') || q.includes('opencode') || q.includes('notebooklm') || q.includes('herramientas de ia')) {
+    return `Patri trabaja con IA aplicada al desarrollo y al producto. Herramientas que usa:
+
+- **Google Gemini / Gemini API**: integración de IA en productos (este portfolio incluye Patri AI con Gemini 2.5 Flash).
+- **Google AI Studio**: pruebas y configuración de prompts/modelos.
+- **ChatGPT**: apoyo en ideación, documentación y resolución de problemas.
+- **OpenCode**: flujo de trabajo de desarrollo asistido por IA en el proyecto.
+- **Lovable**: prototipado y generación rápida de interfaces/productos con IA.
+- **Stitch**: diseño/generación UI y prototipado con apoyo de IA.
+- **Google Flow**: exploración de flujos creativos/IA.
+- **NotebookLM**: usado en el proyecto Sintaxis & Compás para generación de audios del podcast.
+- **Figma**: diseño UI/UX y flujo diseño-código.
+
+Su enfoque es práctico: usar IA para construir productos reales, mejorar la UX y acelerar el desarrollo sin perder calidad.`;
+  }
+
+  if (q.includes('experiencia') || q.includes('trayectoria')) {
+    return `Patri cuenta con experiencia como **Full Stack Developer con IA**, construyendo aplicaciones web completas: frontend en React/Next.js, backend con Node.js/Express y Python/FastAPI, y consumo/creación de APIs.
+
+Tiene experiencia laboral actual como **Desarrolladora Frontend en Digital Web Works (Sevilla)** y un enfoque riguroso en **código limpio, accesibilidad y rendimiento**, aplicando IA en productos reales.`;
+  }
   if (q.includes('disponible') || q.includes('trabajar') || q.includes('contrat') || q.includes('incorpor')) {
-    return `¡Sí! **Patri Aparicio tiene disponibilidad inmediata** para incorporarse a posiciones **Frontend Junior** en modalidad remota o presencial/híbrida (Sevilla, España). Además, actualmente cursa un bootcamp intensivo de más de 600 horas para titularse como **Full Stack**.`;
+    return `Sí. **Patri Aparicio tiene disponibilidad inmediata** para incorporarse como **Full Stack Developer con IA** en modalidad remota o híbrida/presencial (Sevilla, España).`;
   }
 
   if (q.includes('contacto') || q.includes('email') || q.includes('correo') || q.includes('linkedin') || q.includes('github') || q.includes('telefono')) {
-    return `Puedes contactar con Patri hoy mismo a través de:
+    return `Puedes contactar con Patri aquí:
 
-- 📧 **Email**: [apariciodiazpatricia@gmail.com](mailto:apariciodiazpatricia@gmail.com)
-- 💼 **LinkedIn**: [linkedin.com/in/patriciaapariciodiaz](https://linkedin.com/in/patriciaapariciodiaz)
-- 🐙 **GitHub**: [github.com/apariciodiazpatricia-cell](https://github.com/apariciodiazpatricia-cell)
-- 🚀 **Vercel**: [vercel.com/apariciodiazpatricia-cells-projects](https://vercel.com/apariciodiazpatricia-cells-projects)`;
+- **Email**: [apariciodiazpatricia@gmail.com](mailto:apariciodiazpatricia@gmail.com)
+- **LinkedIn**: [linkedin.com/in/patriciaapariciodiaz](https://linkedin.com/in/patriciaapariciodiaz)
+- **GitHub**: [github.com/apariciodiazpatricia-cell](https://github.com/apariciodiazpatricia-cell)
+- **Vercel**: [vercel.com/apariciodiazpatricia-cells-projects](https://vercel.com/apariciodiazpatricia-cells-projects)`;
   }
 
-  if (cvText && (q.includes('cv') || q.includes('currículum') || q.includes('estudio') || q.includes('formaci'))) {
-    return `Patri tiene su CV actualizado en el portfolio. Puedes descargarlo directamente en formato PDF o consultar cualquier duda sobre su formación y competencias.`;
+  if (cvText && (q.includes('cv') || q.includes('currículum') || q.includes('curriculum') || q.includes('estudio') || q.includes('formaci'))) {
+    return `Patri tiene su CV actualizado en el portfolio. Puedes descargarlo en PDF desde la sección **CV** o preguntarme por su experiencia, formación y proyectos.`;
   }
 
-  return `Patri Aparicio es Frontend Developer Junior especializada en React, diseño moderno y consumo de APIs. Puedes explorar sus proyectos destacados, descargar su CV o escribirle directamente a [apariciodiazpatricia@gmail.com](mailto:apariciodiazpatricia@gmail.com). ¿En qué más puedo orientarte?`;
+  return `Patri Aparicio es Full Stack Developer con IA (React/Next.js, Node.js, Python/FastAPI e integración de Gemini). Puedes explorar sus proyectos, descargar su CV o escribirle a [apariciodiazpatricia@gmail.com](mailto:apariciodiazpatricia@gmail.com). ¿En qué más puedo ayudarte?`;
 }
