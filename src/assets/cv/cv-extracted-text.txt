@@ -1,81 +1,101 @@
 
 
-apariciodiazpatricia@gmail.com
-PATRICIAPATRICIA
-APARICIOAPARICIO
-PATRICIA
-APARICIO
-Inglés técnico (Lectura
-de documentación y uso
-de herramientas).
-PERFIL PROFESIONAL
-PROYECTOS DESTACADOS
-Desarrolladora Full Stack Junior
-TECNOLOGÍAS
-Desarrolladora Full Stack junior en formación intensiva en React, Node.js,
-PostgreSQL y APIs REST. 
-Estoy dando un giro profesional hacia el sector tech después de varios años
-trabajando con personas y equipos.
-Me considero una persona cercana, organizada y resolutiva, acostumbrada a
-mejorar procesos. Disfruto creando aplicaciones web con HTML, CSS y
-JavaScript, trabajando con herramientas como Git, Postman, Vercel y Visual
-Studio Code, y explorando cómo la Inteligencia Artificial puede aportar valor real
-a los productos digitales.
-Ubicación
-Contacto
-Sevilla
-Enlaces
-LinkedIn | GitHub |
-Portfolio | Vercel
-HTML5
-CSS3
-JavaScript
-React
-Node.js
- PostgreSQL
-SQL
-Git
-GitHub
-Vercel
-IDIOMAS
-World Cup 26 (React, REST APIs, Vercel)
-Aplicación deportiva con consumo de API en tiempo real para ver equipos,
-estadísticas y resultados. Diseño responsive y despliegue en Vercel.
-HabitatCode (React, Node.js, PostgreSQL)
-Sitio web inmobiliario con catálogo de propiedades, formulario
-de contacto y arquitectura responsive orientada a la conversión.
-Proyecto de IA Generativa (OpenAI, ElevenLabs,
-Suno)
-Creación de contenido multimedia utilizando
-herramientas de IA generativa y edición digital.
-FORMACIÓN TECH
-Bootcamp de Desarrollo Web Full Stack con IA (2026)
-Frontend: HTML5, CSS3, JavaScript, React
-Backend: Node.js, REST APIs, SQL, PostgreSQL
-DevOps: Git, GitHub, Vercel
-IA Aplicada: OpenAI, Google Flow, Suno, Cup Cut.
-STACK TÉCNICO
-Tecnologías: HTML5, CSS3, JavaScript, React,
-Node.js, PostgreSQL, SQL, Git, GitHub, Vercel
-IA y Diseño:
-OpenAI, ElevenLabs, Suno, Figma
-EXPERIENCIA PROFESIONAL
-Atención al Cliente y Back Office | Teleperformance /
-ICCS / Konecta (2018 - 2021)
-Gestión integral de clientes y resolución de incidencias.
-Uso de herramientas digitales y sistemas de gestión.
-Soporte operativo y mejora de procesos de atención al cliente.
-Jefa de Sección y Coordinadora | Sector
-Alimentación
-(1998 - 2018)
-Coordinación de equipos operativos y planificación de tareas.
-Gestión de inventario, proveedores y procesos internos.
-Mejora de la eficiencia operativa y resolución de incidencias.
-HABILIDADES
-Resolución de problemas, trabajo en equipo, comunicación con el cliente,
-organización y gestión de proyectos, aprendizaje continuo.
-627 50 52  39
-MÁS FORMACIONES 
-Community Manager y Redes Sociales
-Fotografía y edición digital (GIMP, Illustrator, Canva, WordPress)
-Peluquería y Estética — Grado Superior
+PATRICIA APARICIO DIAZ 
+                                         Desarrolladora Web Full Stack Junior  
+Sevilla 
+(+34) 627 50 52 39 / apariciodiazpatricia@gmail.com 
+LinkedIn
+ 
+Github 
+ 
+ 
+ 
+Perfil profesional 
+Desarrolladora Web Full Stack Junior especializada en JavaScript, React, HTML5, CSS, 
+Python y APIs REST. Tras más de 20 años trabajando con personas, aporto una sólida 
+orientación al usuario, escucha activa y capacidad para detectar necesidades. Mi 
+experiencia me ha permitido desarrollar competencias en resolución de problemas, 
+comunicación, adaptación, organización y trabajo en equipo. Combino estas habilidades 
+con motivación para encontrar una oportunidad en el sector tecnológico. 
+Experiencia Profesional 
+Desarrolladora Frontend                                                      Septiembre 2026 - Actualidad 
+Digital Web Works · Sevilla 
+● Desarrollo de aplicaciones web con React, JavaScript, HTML5 y CSS3. 
+● Creación de interfaces responsive y componentes reutilizables. 
+● Desarrollo de soluciones digitales adaptadas a necesidades de negocio. 
+● Gestión de versiones con Git/GitHub y mantenimiento de aplicaciones web. 
+Formación  
+ 
+06/2026– 12/2026 Bootcamp de Desarrollo Web Fullstack e Inteligencia 
+Artificial (600 horas) 
+Factoría F5, Remoto. 
+ 
+● Desarrollo Full Stack con React, Node.js, Python, SQL y 
+PostgreSQL. 
+● Diseño de interfaces responsive e integración de APIs 
+REST. 
+● Testing, Git/GitHub y trabajo colaborativo en entornos 
+Agile/Scrum. 
+● Uso de Figma e Inteligencia Artificial aplicada al desarrollo 
+web. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Principales Proyectos  
+ 
+24/07/2026           WORLD CUP 2026 | Repositorio 
+ 
+Aplicación web deportiva | React · JavaScript · REST APIs · CSS3 · Figma 
+● Desarrollo de clasificación, eliminatorias y filtros dinámicos con React. 
+● Integración de APIs externas y gestión del estado. 
+● Diseño responsive para móvil y escritorio. 
+ 
+ 21/08/2026         HABITATCODE INMOBILIARIA | Repositorio 
+ 
+ Plataforma inmobiliaria premium | React · JavaScript · Tailwind CSS · Figma · Stitch  
+● Desarrollo de plataforma inmobiliaria con React y Tailwind CSS. 
+● Implementación responsive y componentes reutilizables a partir de diseños Figma. 
+● Optimización UX y prototipado con Stitch. 
+ 
+04/09/2026          VALHALLA DEL CHATARRERO | Repositorio 
+E-commerce inmersivo | React · JavaScript · OpenWeather API · REST APIs · Figma· 
+Stitch 
+● Desarrollo de e-commerce con React e integración de APIs externas. 
+● Implementación de navegación, interacciones y mejoras UX. 
+● Diseño y prototipado con Figma y Stitch. 
+ 
+Información Adicional 
+ 
+Idiomas Inglés, nivel básico. 
+ Español, nativo. 
+ 
+Competencias 
+Técnicas 
+React · JavaScript · HTML5 · CSS · Tailwind CSS · Python · Vite 
+· React Router · Vitest · QA Testing · Figma · Git/GitHub · Vercel 
+· Postman · Node.js · Express · PostgreSQL/SQL · REST APIs. 
+Metodologías: Agile · Scrum · Kanban · Git Flow  
+  
+Habilidades 
+blandas 
+Pensamiento Analítico · Problem Solving · Aprendizaje Continuo 
+· Adaptabilidad · Trabajo en Equipo · Proactividad  
+  
+ 
+Otros datos  ● Jornada completa y/o parcial 
+● Presencial, híbrido o remoto  
+● Incorporación inmediata. 
+ 
+ 
+ 
+ 

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { Cloud, Sun, CloudRain, Wind, Droplets, MapPin, RefreshCw } from 'lucide-react';
 import { fetchWeather } from '../services/api';
 
