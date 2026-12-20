@@ -1,5 +1,5 @@
-import React from 'react';
-import { Layout, Server, Sparkles, Globe, Cpu, Palette, Wand2, CheckCircle2, ShieldCheck, Database } from 'lucide-react';
+﻿import React from 'react';
+import { Layout, Server, Sparkles, Cpu, Palette, Wand2, CheckCircle2, ShieldCheck, Database } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
 export default function TechStack() {
@@ -12,7 +12,7 @@ export default function TechStack() {
       <div className="border-l-4 border-[#00FF66] pl-4 mb-12">
         <h2 className="text-3xl font-extrabold text-white">Tecnologías & Stack</h2>
         <p className="text-[#A0A0A0] text-sm mt-1">
-          Herramientas frontend, diseño UI/UX (Figma & Stitch), arquitectura backend, testing automatizado e inteligencia artificial.
+          Frontend, backend, bases de datos, testing automatizado e integración de IA aplicada a producto.
         </p>
       </div>
 
@@ -32,7 +32,7 @@ export default function TechStack() {
 
             <h3 className="text-lg font-bold text-white mb-2">Desarrollo Frontend</h3>
             <p className="text-xs text-gray-400 mb-5 leading-relaxed min-h-[36px]">
-              Componentes modulares React, maquetación UI/UX moderna y diseño responsive de alta fidelidad.
+              Interfaces modernas con React/Next.js, componentes reutilizables y diseño responsive de alta fidelidad.
             </p>
 
             <div className="space-y-3.5">
@@ -55,14 +55,14 @@ export default function TechStack() {
 
           <div className="mt-6 p-3.5 rounded-xl bg-black border border-[#222] flex items-center justify-between">
             <div className="space-y-0.5">
-              <span className="text-[10px] text-[#00FF66] font-mono font-bold">// REACT ECOSYSTEM</span>
-              <p className="text-xs font-bold text-white">Componentes Modulares & Hooks</p>
+              <span className="text-[10px] text-[#00FF66] font-mono font-bold">// FRONTEND STACK</span>
+              <p className="text-xs font-bold text-white">React · Next.js · Tailwind</p>
             </div>
             <Cpu className="w-4 h-4 text-[#00FF66]" />
           </div>
         </div>
 
-        {/* TARJETA 2: Diseño UI/UX & Prototipado (Figma & Stitch) */}
+        {/* TARJETA 2: Diseño UI/UX & Prototipado */}
         <div className="bg-[#121212] border border-[#222] hover:border-[#00FFAA]/60 transition duration-300 rounded-2xl p-6 shadow-xl flex flex-col justify-between group h-full">
           <div>
             <div className="flex items-center justify-between mb-5">
@@ -100,7 +100,7 @@ export default function TechStack() {
           <div className="mt-6 p-3.5 rounded-xl bg-black border border-[#222] flex items-center justify-between">
             <div className="space-y-0.5">
               <span className="text-[10px] text-[#00FFAA] font-mono font-bold">// FIGMA TO CODE</span>
-              <p className="text-xs font-bold text-white">Pixel-Perfect React UI</p>
+              <p className="text-xs font-bold text-white">Pixel-Perfect UI</p>
             </div>
             <Wand2 className="w-4 h-4 text-[#00FFAA]" />
           </div>
@@ -118,9 +118,9 @@ export default function TechStack() {
               </span>
             </div>
 
-            <h3 className="text-lg font-bold text-white mb-2">Backend & Modelos IA</h3>
+            <h3 className="text-lg font-bold text-white mb-2">Backend, Datos & IA</h3>
             <p className="text-xs text-gray-400 mb-5 leading-relaxed min-h-[36px]">
-              Servicios REST en Node.js/Express, integración oficial de Google Gemini 2.5 Flash API y bases de datos.
+              APIs REST con Node.js/Express y Python/FastAPI, bases de datos SQL y integración de IA con Google Gemini.
             </p>
 
             <div className="space-y-3.5">
@@ -144,7 +144,7 @@ export default function TechStack() {
           <div className="mt-6 p-3.5 rounded-xl bg-black border border-[#222] flex items-center justify-between">
             <div className="space-y-0.5">
               <span className="text-[10px] text-[#FFE600] font-mono font-bold">// FULL STACK PIPELINE</span>
-              <p className="text-xs font-bold text-white">Express + Gemini AI + REST CRUD</p>
+              <p className="text-xs font-bold text-white">FastAPI · Node · SQL · Gemini</p>
             </div>
             <Database className="w-4 h-4 text-[#FFE600]" />
           </div>
@@ -164,7 +164,7 @@ export default function TechStack() {
 
             <h3 className="text-lg font-bold text-white mb-2">Testing & Calidad de Código</h3>
             <p className="text-xs text-gray-400 mb-5 leading-relaxed min-h-[36px]">
-              Pruebas unitarias y de componentes con <strong>Vitest</strong> y <strong>React Testing Library</strong>, asegurando fiabilidad.
+              Pruebas unitarias y de componentes con <strong>Vitest</strong>, <strong>React Testing Library</strong> y <strong>Pytest</strong>.
             </p>
 
             <div className="space-y-3.5">
@@ -187,8 +187,8 @@ export default function TechStack() {
 
           <div className="mt-6 p-3.5 rounded-xl bg-black border border-[#222] flex items-center justify-between">
             <div className="space-y-0.5">
-              <span className="text-[10px] text-[#00FF66] font-mono font-bold">// AUTOMATED TESTS</span>
-              <p className="text-xs font-bold text-white">Vitest &amp; RTL Passed (10/10)</p>
+              <span className="text-[10px] text-[#00FF66] font-mono font-bold">// QUALITY FIRST</span>
+              <p className="text-xs font-bold text-white">Tests, linting y código mantenible</p>
             </div>
             <CheckCircle2 className="w-4 h-4 text-[#00FF66]" />
           </div>

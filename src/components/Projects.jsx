@@ -1,5 +1,5 @@
-import React from 'react';
-import { Trophy, Home, ShoppingCart, Tv, Sparkles, ArrowUpRight } from 'lucide-react';
+﻿import React from 'react';
+import { Trophy, Home, ShoppingCart, Tv, Sparkles, ArrowUpRight, Server, Music } from 'lucide-react';
 import { GithubIcon } from './Icons';
 import { portfolioData } from '../data/portfolioData';
 import buhardillaVideo from '../assets/buhardilla-demo.mp4';
@@ -24,6 +24,8 @@ export default function Projects() {
       case 'habitatcode': return <Home className="w-5 h-5 text-[#FFE600]" />;
       case 'valhalla-chatarrero': return <ShoppingCart className="w-5 h-5 text-[#FF6B00]" />;
       case 'buhardilla-retro': return <Tv className="w-5 h-5 text-[#00FFAA]" />;
+      case 'pluxee-employee-benefits': return <Server className="w-5 h-5 text-[#00FF66]" />;
+      case 'sintaxis-y-compas': return <Music className="w-5 h-5 text-[#d946ef]" />;
       default: return <Sparkles className="w-5 h-5 text-[#00FF66]" />;
     }
   };
@@ -36,7 +38,7 @@ export default function Projects() {
         <div className="border-l-4 border-[#00FF66] pl-4">
           <h2 className="text-3xl font-extrabold text-white">Proyectos & Casos de Éxito</h2>
           <p className="text-[#A0A0A0] text-sm mt-1 max-w-xl">
-            Aplicaciones desarrolladas con React, APIs en tiempo real, integración climática y diseño responsive.
+            Aplicaciones full stack desarrolladas con React, Node.js/Python, APIs, IA y diseño responsive.
           </p>
         </div>
 
@@ -49,7 +51,7 @@ export default function Projects() {
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
         
         {projects.map((project) => {
-          const media = mediaMap[project.id];
+          const media = mediaMap[project.id] || (project.video ? { type: 'video', src: project.video } : project.image ? { type: 'image', src: project.image } : null);
 
           return (
             <div
@@ -79,10 +81,10 @@ export default function Projects() {
                 {!media && (
                   <div className="w-full h-full bg-gradient-to-tr from-black via-[#0d1f14] to-black flex flex-col items-center justify-center text-center p-6 text-white relative">
                     <div className="w-16 h-16 rounded-2xl bg-[#00FF66]/10 border border-[#00FF66]/40 flex items-center justify-center mb-3 shadow-[0_0_30px_rgba(0,255,102,0.3)]">
-                      <Trophy className="w-8 h-8 text-[#00FF66]" />
+                      <Sparkles className="w-8 h-8 text-[#00FF66]" />
                     </div>
-                    <h4 className="font-mono font-bold text-lg text-white">WORLD CUP 2026 // LIVE STATS</h4>
-                    <p className="text-xs text-[#00FF66] font-mono mt-1">Sports Data & Dynamic Routing</p>
+                    <h4 className="font-mono font-bold text-lg text-white">{project.title}</h4>
+                    <p className="text-xs text-[#00FF66] font-mono mt-1">{project.badge}</p>
                   </div>
                 )}
 
@@ -95,7 +97,7 @@ export default function Projects() {
 
                 {/* Resaltado del proyecto */}
                 <div className="absolute bottom-2.5 left-3 right-3 px-3 py-1 rounded-lg bg-black/85 backdrop-blur-md border border-white/10 text-[11px] text-[#00FF66] font-mono truncate">
-                  ⚡ {project.highlight}
+                  ✦ {project.highlight}
                 </div>
               </div>
 
