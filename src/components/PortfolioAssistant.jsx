@@ -16,9 +16,9 @@ export default function PortfolioAssistant() {
     {
       id: 'welcome',
       sender: 'bot',
-      text: `¡Hola! 👋 Soy **Patri AI**, asistente de **Patri Aparicio** potenciado por **Google Gemini 2.5 Flash**.
+            text: `Hola! Soy **Patri AI**, asistente de **Patri Aparicio** potenciado por **Google Gemini 2.5 Flash**.
 
-Tengo sincronizado su **CV oficial**, proyectos y stack. Pregúntame sobre su experiencia en **React**, diseño en **Figma/Stitch**, backend o disponibilidad.
+Tengo sincronizado su **CV oficial**, proyectos y stack. Pregúntame sobre su experiencia como **Full Stack Developer con IA**, sus proyectos, stack o disponibilidad.
 
 ¿Qué deseas explorar hoy?`,
       timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })

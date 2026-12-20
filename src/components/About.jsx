@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { portfolioData } from '../data/portfolioData';
 import HeroRobot from './HeroRobot';
 
@@ -9,7 +9,7 @@ export default function About() {
   return (
     <section id="about" className="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto font-mono relative">
       
-      {/* 🤖 Droide explorador patrullando justo arriba de Sobre Mí */}
+      {/* Droide explorador patrullando justo arriba de Sobre Mí */}
       <HeroRobot />
 
       {/* Header de Sección */}
@@ -27,18 +27,18 @@ export default function About() {
           </div>
 
           <h3 className="text-2xl md:text-3xl font-bold text-white leading-tight">
-            Frontend Junior con identidad visual y formación intensiva para Full Stack.
+            Desarrolladora Full Stack especializada en crear experiencias digitales donde tecnología, diseño e inteligencia artificial se encuentran.
           </h3>
 
           <p className="text-[#A0A0A0] text-sm md:text-base leading-relaxed">
-            Me muevo como pez en el agua en el desarrollo frontend: estructurando interfaces modulares en <strong>React</strong>, cuidando cada detalle de la experiencia de usuario con <strong>Tailwind CSS</strong>, diseñando con <strong>Figma y Stitch</strong>, y optimizando el rendimiento.
+            Desarrollo aplicaciones web de principio a fin: interfaces modulares en <strong>React</strong>, experiencias cuidadas con <strong>Tailwind CSS</strong>, diseño con <strong>Figma y Stitch</strong> y backends con <strong>Node.js</strong> y APIs.
           </p>
 
           <p className="text-[#A0A0A0] text-sm md:text-base leading-relaxed bg-black/50 p-4 rounded-xl border border-[#1c1c1c]">
-            Actualmente <span className="text-[#00FF66] font-semibold">estoy inmersa en un bootcamp intensivo de más de 600 horas para completar mi formación y titularme como Full Stack</span>. Doy un giro hacia el sector tech con una sólida trayectoria previa en resolución ágil de problemas.
+            Integro <span className="text-[#00FF66] font-semibold">inteligencia artificial en productos reales</span> (como este portfolio con asistente IA) y aporto una trayectoria previa en coordinación y resolución ágil de problemas, con una base de formación intensiva de <span className="text-[#00FF66] font-semibold">+600 horas</span> en desarrollo web.
           </p>
 
-          {/* Estadísticas Clave (Tarjetas con tono gris de la paleta principal) */}
+          {/* Estadísticas Clave */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
             {profile.stats.map((st, i) => (
               <div 
@@ -107,11 +107,11 @@ export default function About() {
                 <p><span className="text-[#00FF66]">const</span> <span className="text-yellow-400">patricia</span> = &#123;</p>
                 <p className="pl-4">name: <span className="text-green-300">"Patricia Aparicio Díaz"</span>,</p>
                 <p className="pl-4">displayName: <span className="text-green-300">"Patri Aparicio"</span>,</p>
-                <p className="pl-4">role: <span className="text-green-300">"Frontend Developer Junior"</span>,</p>
-                <p className="pl-4">bootcamp: <span className="text-green-300">"+600 horas intensivas"</span>,</p>
-                <p className="pl-4">target: <span className="text-green-300">"Full Stack Developer"</span>,</p>
+                <p className="pl-4">role: <span className="text-green-300">"Full Stack Developer con IA"</span>,</p>
+                <p className="pl-4">training: <span className="text-green-300">"+600 horas intensivas"</span>,</p>
+                <p className="pl-4">focus: <span className="text-green-300">"Producto web + IA"</span>,</p>
                 <p className="pl-4">location: <span className="text-green-300">"Sevilla, España"</span>,</p>
-                <p className="pl-4">stack: <span className="text-yellow-300">["React", "JavaScript", "Tailwind CSS", "Figma", "Stitch"]</span></p>
+                <p className="pl-4">stack: <span className="text-yellow-300">["React", "Node.js", "Tailwind", "Gemini API"]</span></p>
                 <p>&#125;;</p>
               </div>
             )}
@@ -119,23 +119,23 @@ export default function About() {
             {activeTab === 'philosophy' && (
               <div>
                 <p className="text-[#777]">// Principios de desarrollo de software</p>
-                <p><span className="text-[#00FF66]">class</span> <span className="text-yellow-400">FrontendCraft</span> &#123;</p>
+                <p><span className="text-[#00FF66]">class</span> <span className="text-yellow-400">FullStackCraft</span> &#123;</p>
                 <p className="pl-4">cleanCode = <span className="text-blue-400">true</span>;</p>
                 <p className="pl-4">userExperience = <span className="text-green-300">"Zero friction & pixel perfection"</span>;</p>
-                <p className="pl-4">performance = <span className="text-yellow-300">"Modular components & fast load"</span>;</p>
-                <p className="pl-4"><span className="text-[#00FF66]">build</span>() &#123; <span className="text-[#00FF66]">return</span> <span className="text-green-300">"Interfaces that work on first try"</span>; &#125;</p>
+                <p className="pl-4">aiIntegration = <span className="text-green-300">"Useful, real, human-centered"</span>;</p>
+                <p className="pl-4"><span className="text-[#00FF66]">build</span>() &#123; <span className="text-[#00FF66]">return</span> <span className="text-green-300">"Products that work end-to-end"</span>; &#125;</p>
                 <p>&#125;;</p>
               </div>
             )}
 
             {activeTab === 'learning' && (
               <div>
-                <p className="text-[#777]">// Estado actual de formación continua</p>
-                <p><span className="text-[#00FF66]">const</span> <span className="text-yellow-400">currentSprint</span> = &#123;</p>
-                <p className="pl-4">bootcamp: <span className="text-green-300">"Bootcamp intensivo (+600h)"</span>,</p>
-                <p className="pl-4">currentFocus: <span className="text-green-300">"Frontend Junior (React & JS)"</span>,</p>
-                <p className="pl-4">target: <span className="text-yellow-300">"Full Stack Developer"</span>,</p>
-                <p className="pl-4">dedication: <span className="text-blue-400">"100% daily active training"</span></p>
+                <p className="text-[#777]">// Evolución y enfoque actual</p>
+                <p><span className="text-[#00FF66]">const</span> <span className="text-yellow-400">currentFocus</span> = &#123;</p>
+                <p className="pl-4">role: <span className="text-green-300">"Full Stack Developer con IA"</span>,</p>
+                <p className="pl-4">building: <span className="text-green-300">"Web apps end-to-end"</span>,</p>
+                <p className="pl-4">ai: <span className="text-yellow-300">"Gemini / asistentes / automatización"</span>,</p>
+                <p className="pl-4">mindset: <span className="text-blue-400">"Aprendizaje continuo"</span></p>
                 <p>&#125;;</p>
               </div>
             )}

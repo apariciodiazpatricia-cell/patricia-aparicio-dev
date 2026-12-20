@@ -8,7 +8,7 @@ import ApiWidget from './ApiWidget';
 
 export default function Hero({ onOpenAssistant }) {
   const { profile } = portfolioData;
-  const fullText = "Desarrolladora Frontend Junior";
+  const fullText = "Full Stack Developer con IA";
   const [displayedText, setDisplayedText] = useState('');
   const [index, setIndex] = useState(0);
 
@@ -61,10 +61,8 @@ export default function Hero({ onOpenAssistant }) {
             <span className="text-[#00FF66] font-bold">&gt; </span>
             <span className="text-white">{displayedText}</span>
             <span className="animate-pulse text-[#00FF66] font-black ml-1">_</span>
-          </div>
-
-          <p className="text-[#888] text-xs sm:text-sm leading-relaxed max-w-xl">
-            Desarrolladora <strong>Frontend Junior</strong> especializada en <strong>React</strong>, <strong>JavaScript</strong>, <strong>Tailwind CSS</strong>, diseño UI en <strong>Figma &amp; Stitch</strong> y consumo de APIs. Actualmente inmersa en un <strong>bootcamp intensivo de +600 horas</strong> para convertirse en <strong>Full Stack</strong>.
+          </div>          <p className="text-[#888] text-xs sm:text-sm leading-relaxed max-w-xl">
+            <strong>Full Stack Developer con IA</strong> especializada en <strong>React</strong>, <strong>Node.js</strong> y <strong>Tailwind CSS</strong>. Integro soluciones de <strong>inteligencia artificial</strong> en productos reales, con diseño UI en <strong>Figma &amp; Stitch</strong> y foco en calidad y experiencia de usuario.
           </p>
 
           {/* Botones de acción (CTAs) */}
@@ -156,7 +154,7 @@ export default function Hero({ onOpenAssistant }) {
               <img
                 src={avatarImg}
                 alt="Patricia Aparicio Díaz"
-                className="w-full h-full object-cover rounded-[22px] bg-black group-hover:scale-105 transition-transform duration-700 filter contrast-[1.08] brightness-[0.95]"
+                className="w-full h-full object-contain object-center rounded-[22px] bg-black group-hover:scale-[1.02] transition-transform duration-700 filter contrast-[1.08] brightness-[0.95]"
               />
 
               {/* 📺 CAPA 1: Rayitas de Monitor Futurista (CRT Scanlines interlineadas) */}
@@ -195,20 +193,20 @@ export default function Hero({ onOpenAssistant }) {
                     <span>Patri Aparicio</span>
                     <span className="text-[10px] text-[#00FF66] font-mono">&lt;dev/&gt;</span>
                   </h3>
-                  <p className="text-[10px] text-[#00FF66] font-mono">&gt; FRONTEND_CORE</p>
+                  <p className="text-[10px] text-[#00FF66] font-mono">&gt; FULLSTACK_IA</p>
                 </div>
                 <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-[#00FF66]/20 text-[#00FF66] border border-[#00FF66]/40 font-bold animate-pulse">ONLINE</span>
               </div>
             </div>
 
-            {/* Chip Flotante 1: React 19 */}
+            {/* Chip Flotante 1: Full Stack */}
             <div className="absolute -top-3 -left-4 sm:-left-6 bg-black/95 border border-[#00FF66]/60 px-3 py-1.5 rounded-2xl shadow-[0_0_20px_rgba(0,255,102,0.3)] flex items-center gap-2 z-30">
               <div className="w-6 h-6 rounded-lg bg-[#00FF66]/10 flex items-center justify-center text-[#00FF66]">
                 <Code2 className="w-3.5 h-3.5" />
               </div>
               <div>
-                <div className="text-[11px] font-bold text-white">React 19</div>
-                <p className="text-[8px] text-[#00FF66] font-mono">&gt; clean_code</p>
+                <div className="text-[11px] font-bold text-white">Full Stack</div>
+                <p className="text-[8px] text-[#00FF66] font-mono">&gt; end_to_end</p>
               </div>
             </div>
 

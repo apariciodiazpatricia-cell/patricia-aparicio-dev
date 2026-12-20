@@ -43,7 +43,7 @@ export default function Navbar({ onOpenAssistant }) {
               <span>Patri Aparicio</span>
               <span className="w-2 h-2 rounded-full bg-[#00E575] shadow-[0_0_8px_#00E575] animate-pulse"></span>
             </div>
-            <p className="text-[10px] text-slate-500 font-mono hidden sm:block">Frontend Dev & React</p>
+            <p className="text-[10px] text-slate-500 font-mono hidden sm:block">Full Stack Dev & IA</p>
           </div>
         </div>
 

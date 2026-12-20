@@ -65,10 +65,10 @@ export default function Footer() {
               // CORE_SYSTEM: ONLINE
             </div>
             <h3 className="text-xl font-extrabold text-white tracking-wide">
-              {profile.displayName} <span className="text-[#00FF66]">// Frontend Dev Jr</span>
+              {profile.displayName} <span className="text-[#00FF66]">// Full Stack Dev · IA</span>
             </h3>
-            <p className="text-[#A0A0A0] text-xs leading-relaxed font-mono bg-black/40 p-3 rounded-lg border border-[#1a1a1a]">
-              &gt; Código limpio en React, diseño UI/UX de alto impacto y formación intensiva continua. Transformo requerimientos en interfaces interactivas de primer nivel.
+                        <p className="text-[#A0A0A0] text-xs leading-relaxed font-mono bg-black/40 p-3 rounded-lg border border-[#1a1a1a]">
+              &gt; Desarrollo Full Stack con IA: React, Node.js y productos web de principio a fin. Código limpio, diseño UI/UX cuidado e integración de inteligencia artificial en experiencias reales.
             </p>
           </div>
 
