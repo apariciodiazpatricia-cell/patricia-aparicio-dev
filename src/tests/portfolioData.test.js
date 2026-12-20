@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+﻿import { describe, it, expect } from 'vitest';
 import { portfolioData } from '../data/portfolioData';
 
 describe('Portfolio Data Integrity Tests', () => {
@@ -6,14 +6,17 @@ describe('Portfolio Data Integrity Tests', () => {
     expect(portfolioData.profile.displayName).toBe('Patri Aparicio');
     expect(portfolioData.profile.fullName).toBe('Patricia Aparicio Díaz');
     expect(portfolioData.profile.email).toBe('apariciodiazpatricia@gmail.com');
+    expect(portfolioData.profile.title).toContain('Full Stack Developer');
     expect(portfolioData.profile.location).toContain('Sevilla');
   });
 
-  it('should include 4 main featured projects with required fields', () => {
+  it('should include main featured projects with required fields', () => {
     expect(portfolioData.projects).toBeDefined();
-    expect(portfolioData.projects.length).toBe(4);
+    expect(portfolioData.projects.length).toBe(6);
 
     const projectIds = portfolioData.projects.map(p => p.id);
+    expect(projectIds).toContain('pluxee-employee-benefits');
+    expect(projectIds).toContain('sintaxis-y-compas');
     expect(projectIds).toContain('world-cup-2026');
     expect(projectIds).toContain('habitatcode');
     expect(projectIds).toContain('valhalla-chatarrero');
@@ -27,11 +30,13 @@ describe('Portfolio Data Integrity Tests', () => {
     });
   });
 
-  it('should include testing and core competencies in skills', () => {
+  it('should include backend, AI and testing competencies in skills', () => {
     expect(portfolioData.skills).toBeDefined();
     expect(portfolioData.skills.frontend).toBeDefined();
+    expect(portfolioData.skills.backendAndAi).toBeDefined();
     expect(portfolioData.skills.testing).toBeDefined();
     expect(portfolioData.skills.frontend.some(s => s.name.includes('React'))).toBe(true);
+    expect(portfolioData.skills.backendAndAi.some(s => s.name.toLowerCase().includes('python') || s.name.toLowerCase().includes('fastapi'))).toBe(true);
     expect(portfolioData.skills.testing.some(s => s.name.includes('Vitest'))).toBe(true);
   });
 

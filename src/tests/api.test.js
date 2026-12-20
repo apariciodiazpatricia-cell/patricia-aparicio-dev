@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+﻿import { describe, it, expect } from 'vitest';
 import { sendChatMessage, fetchWeather } from '../services/api';
 
 describe('API Services & Smart Fallback Tests', () => {
@@ -17,7 +17,7 @@ describe('API Services & Smart Fallback Tests', () => {
   it('should respond with availability information on hiring questions', async () => {
     const response = await sendChatMessage('¿Estás disponible para trabajar?');
     expect(response.toLowerCase()).toContain('disponib');
-    expect(response).toContain('Frontend Junior');
+    expect(response).toContain('Full Stack Developer');
   });
 
   it('should fetch weather or return default fallback for Sevilla', async () => {
