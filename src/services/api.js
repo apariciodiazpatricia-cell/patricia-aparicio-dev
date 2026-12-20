@@ -65,31 +65,77 @@ export async function uploadCvFile(file) {
  * Consulta el clima de OpenWeather (vía backend o directo)
  */
 export async function fetchWeather(city = 'Seville') {
+  const weatherCodeToText = (code, isDay) => {
+    const map = {
+      0: isDay ? 'Despejado' : 'Noche despejada',
+      1: isDay ? 'Mayormente despejado' : 'Noche mayormente despejada',
+      2: 'Parcialmente nublado',
+      3: 'Nublado',
+      45: 'Niebla', 48: 'Niebla con escarcha',
+      51: 'Llovizna ligera', 53: 'Llovizna', 55: 'Llovizna intensa',
+      61: 'Lluvia ligera', 63: 'Lluvia', 65: 'Lluvia intensa',
+      71: 'Nieve ligera', 73: 'Nieve', 75: 'Nieve intensa',
+      80: 'Chubascos ligeros', 81: 'Chubascos', 82: 'Chubascos fuertes',
+      95: 'Tormenta',
+    };
+    return map[code] || 'Tiempo variable';
+  };
+  const weatherCodeToIcon = (code, isDay) => {
+    if (code === 0 || code === 1) return isDay ? '01d' : '01n';
+    if (code === 2) return isDay ? '02d' : '02n';
+    if (code === 3) return isDay ? '03d' : '03n';
+    if (code === 45 || code === 48) return '50d';
+    if (code >= 51 && code <= 67) return '10d';
+    if (code >= 71 && code <= 77) return '13d';
+    if (code >= 80 && code <= 82) return '09d';
+    if (code >= 95) return '11d';
+    return isDay ? '01d' : '01n';
+  };
+
   try {
     const res = await fetch(`${API_BASE}/weather?city=${city}`);
     if (res.ok) {
       return await res.json();
     }
   } catch (e) {
-    console.warn('Weather fetch error:', e);
+    console.warn('Weather backend no disponible, usando Open-Meteo:', e.message);
   }
 
-  // Fallback con datos reales de Sevilla
+  try {
+    const url = 'https://api.open-meteo.com/v1/forecast?latitude=37.3886&longitude=-5.9823&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m,is_day&timezone=Europe%2FMadrid';
+    const res = await fetch(url);
+    if (res.ok) {
+      const data = await res.json();
+      const current = data.current;
+      const isDay = current.is_day === 1;
+      return {
+        city: 'Sevilla, ES',
+        temp: Math.round(current.temperature_2m),
+        condition: weatherCodeToText(current.weather_code, isDay),
+        icon: weatherCodeToIcon(current.weather_code, isDay),
+        humidity: Math.round(current.relative_humidity_2m),
+        windSpeed: Math.round(current.wind_speed_10m),
+        isMock: false
+      };
+    }
+  } catch (e) {
+    console.warn('Open-Meteo fallback error:', e.message);
+  }
+
   return {
     city: 'Sevilla, ES',
-    temp: 24,
-    condition: 'Cielo Despejado',
-    icon: '01d',
-    humidity: 42,
-    windSpeed: 10,
+    temp: null,
+    condition: 'No disponible',
+    icon: '01n',
+    humidity: null,
+    windSpeed: null,
     isMock: true
   };
 }
 
 /**
  * Respuestas inteligentes contextuales cuando el backend no está iniciado
- */
-function getLocalSmartResponse(message, cvText = '') {
+ */function getLocalSmartResponse(message, cvText = '') {
   const q = message.toLowerCase();
 
   if (q.includes('quién es') || q.includes('quien es') || q.includes('sobre patri') || q.includes('present') || q.includes('perfil') || q.includes('hola') || q.includes('buenas')) {

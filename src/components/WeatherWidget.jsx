@@ -1,5 +1,5 @@
 ﻿import React, { useState, useEffect } from 'react';
-import { Cloud, Sun, CloudRain, Wind, Droplets, MapPin, RefreshCw } from 'lucide-react';
+import { Cloud, Sun, CloudRain, Wind, Droplets, MapPin, RefreshCw, Moon, CloudMoon } from 'lucide-react';
 import { fetchWeather } from '../services/api';
 
 export default function WeatherWidget({ compact = false }) {
@@ -22,10 +22,19 @@ export default function WeatherWidget({ compact = false }) {
     loadWeather();
   }, []);
 
-  const getWeatherIcon = (condition = '') => {
+  const getWeatherIcon = (condition = '', icon = '') => {
     const c = condition.toLowerCase();
-    if (c.includes('lluvia') || c.includes('rain')) return <CloudRain className="w-4 h-4 text-[#00E5FF]" />;
-    if (c.includes('nube') || c.includes('cloud') || c.includes('cubierto')) return <Cloud className="w-4 h-4 text-gray-400" />;
+    const isNight = icon.endsWith('n') || c.includes('noche');
+    if (c.includes('lluv') || c.includes('rain') || c.includes('chubasco') || c.includes('llovizna')) {
+      return <CloudRain className="w-4 h-4 text-[#00E5FF]" />;
+    }
+    if (c.includes('nube') || c.includes('cloud') || c.includes('cubierto') || c.includes('niebla')) {
+      return isNight ? <CloudMoon className="w-4 h-4 text-gray-300" /> : <Cloud className="w-4 h-4 text-gray-400" />;
+    }
+    if (c.includes('tormenta') || c.includes('storm')) {
+      return <CloudRain className="w-4 h-4 text-[#7dd3fc]" />;
+    }
+    if (isNight) return <Moon className="w-4 h-4 text-[#C4D7FF]" />;
     return <Sun className="w-4 h-4 text-[#FFE600] animate-spin-slow" />;
   };
 
@@ -46,8 +55,8 @@ export default function WeatherWidget({ compact = false }) {
           <span>{weather?.city || 'Sevilla, ES'}</span>
         </span>
         <span className="w-1 h-1 rounded-full bg-gray-600"></span>
-        <span className="font-bold text-white">{weather?.temp ?? 24}°C</span>
-        {getWeatherIcon(weather?.condition)}
+        <span className="font-bold text-white">{weather?.temp ?? '--'}°C</span>
+        {getWeatherIcon(weather?.condition, weather?.icon)}
       </div>
     );
   }
@@ -61,7 +70,7 @@ export default function WeatherWidget({ compact = false }) {
           </div>
           <div>
             <h4 className="text-xs font-bold text-white uppercase">{weather?.city || 'Sevilla, ES'}</h4>
-            <span className="text-[10px] text-[#00FF66] opacity-80">// OPENWEATHER_API</span>
+            <span className="text-[10px] text-[#00FF66] opacity-80">// WEATHER_LIVE</span>
           </div>
         </div>
         <button
@@ -76,24 +85,24 @@ export default function WeatherWidget({ compact = false }) {
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-3">
           <div className="p-2 rounded-xl bg-black border border-[#222]">
-            {getWeatherIcon(weather?.condition)}
+            {getWeatherIcon(weather?.condition, weather?.icon)}
           </div>
           <div>
             <div className="text-2xl font-black text-white font-mono tracking-tight">
-              {weather?.temp ?? 24}<span className="text-sm font-normal text-gray-400">°C</span>
+              {weather?.temp ?? '--'}<span className="text-sm font-normal text-gray-400">°C</span>
             </div>
-            <p className="text-xs text-gray-300 capitalize font-mono">{weather?.condition || 'Despejado'}</p>
+            <p className="text-xs text-gray-300 capitalize font-mono">{weather?.condition || 'No disponible'}</p>
           </div>
         </div>
 
         <div className="text-right space-y-1 text-[11px] font-mono text-gray-400">
           <div className="flex items-center justify-end gap-1.5">
             <Droplets className="w-3 h-3 text-[#00E5FF]" />
-            <span>Humedad: <strong className="text-white">{weather?.humidity ?? 45}%</strong></span>
+            <span>Humedad: <strong className="text-white">{weather?.humidity ?? '--'}%</strong></span>
           </div>
           <div className="flex items-center justify-end gap-1.5">
             <Wind className="w-3 h-3 text-[#00FF66]" />
-            <span>Viento: <strong className="text-white">{weather?.windSpeed ?? 12} km/h</strong></span>
+            <span>Viento: <strong className="text-white">{weather?.windSpeed ?? '--'} km/h</strong></span>
           </div>
         </div>
       </div>
