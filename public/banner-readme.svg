@@ -1,0 +1,62 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF66"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#FF00CC"/>
+    </linearGradient>
+    <linearGradient id="neon2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FF66" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00C853" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00FF66" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="360" fill="#070a07"/>
+  <rect width="1200" height="360" fill="url(#grid)"/>
+  <circle cx="1050" cy="180" r="220" fill="#00FF66" fill-opacity="0.03"/>
+  <circle cx="150" cy="300" r="180" fill="#FF00CC" fill-opacity="0.03"/>
+
+  <!-- frame -->
+  <rect x="18" y="18" width="1164" height="324" rx="18" fill="none" stroke="url(#neon)" stroke-width="2" opacity="0.9"/>
+  <rect x="28" y="28" width="1144" height="304" rx="14" fill="none" stroke="#00FF66" stroke-opacity="0.15" stroke-width="1"/>
+
+  <!-- top bar -->
+  <text x="60" y="68" font-family="Consolas, 'Courier New', monospace" font-size="16" fill="#00FF66" fill-opacity="0.9">&gt; booting portfolio_system...  [OK]  // FULL_STACK_DEV_CON_IA</text>
+
+  <!-- name -->
+  <text x="60" y="140" font-family="Arial Black, Arial, sans-serif" font-size="64" font-weight="900" fill="#FFFFFF">Patri Aparicio</text>
+  <text x="60" y="140" font-family="Arial Black, Arial, sans-serif" font-size="64" font-weight="900" fill="url(#neon2)" filter="url(#glow)" opacity="0.25">Patri Aparicio</text>
+
+  <!-- role -->
+  <text x="60" y="188" font-family="Consolas, 'Courier New', monospace" font-size="30" fill="#00FF66" filter="url(#glow)">Full Stack Developer con IA</text>
+
+  <!-- stack line -->
+  <text x="60" y="235" font-family="Consolas, 'Courier New', monospace" font-size="18" fill="#B7C7B7">React · Next.js · Node.js · Python · FastAPI · PostgreSQL · Gemini AI</text>
+
+  <!-- contact -->
+  <text x="60" y="285" font-family="Consolas, 'Courier New', monospace" font-size="17" fill="#00E5FF">✉ apariciodiazpatricia@gmail.com</text>
+  <text x="430" y="285" font-family="Consolas, 'Courier New', monospace" font-size="17" fill="#00E5FF">in linkedin.com/in/patriciaapariciodiaz</text>
+  <text x="60" y="315" font-family="Consolas, 'Courier New', monospace" font-size="17" fill="#FF7AD9">⌂ github.com/apariciodiazpatricia-cell</text>
+  <text x="470" y="315" font-family="Consolas, 'Courier New', monospace" font-size="17" fill="#FFE86A">▲ patricia-aparicio-dev.vercel.app</text>
+
+  <!-- right badge -->
+  <rect x="930" y="95" width="210" height="210" rx="20" fill="#0d0d0d" stroke="#00FF66" stroke-opacity="0.5" stroke-width="2"/>
+  <text x="1035" y="190" font-family="Arial Black, Arial, sans-serif" font-size="86" font-weight="900" text-anchor="middle" fill="url(#neon)" filter="url(#glow)">PA</text>
+  <text x="1035" y="255" font-family="Consolas, 'Courier New', monospace" font-size="16" text-anchor="middle" fill="#00FF66">&lt;dev /&gt; ONLINE</text>
+  <circle cx="1108" cy="120" r="6" fill="#00FF66">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- bottom accent -->
+  <rect x="40" y="336" width="1120" height="3" rx="2" fill="url(#neon)" opacity="0.8"/>
+</svg>
