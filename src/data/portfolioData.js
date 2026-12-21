@@ -1,9 +1,9 @@
-﻿export const portfolioData = {
+export const portfolioData = {
   profile: {
     fullName: "Patricia Aparicio Díaz",
     displayName: "Patri Aparicio",
     title: "Full Stack Developer con IA",
-    tagline: "Full Stack Developer con IA especializada en React, Node.js/Python y productos web potenciados con inteligencia artificial. Construyo interfaces modernas, APIs robustas y experiencias digitales con foco en calidad y producto.",
+    tagline: "Full Stack Developer con IA especializada en frontend y backend (React, Next.js, Node.js, Python) y productos web potenciados con inteligencia artificial. Construyo interfaces modernas, APIs robustas y experiencias digitales con foco en calidad y producto.",
     location: "Sevilla, España",
     phone: "627 50 52 39",
     email: "apariciodiazpatricia@gmail.com",

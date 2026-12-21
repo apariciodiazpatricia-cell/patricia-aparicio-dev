@@ -62,7 +62,7 @@ export default function Hero({ onOpenAssistant }) {
             <span className="text-white">{displayedText}</span>
             <span className="animate-pulse text-[#00FF66] font-black ml-1">_</span>
           </div>          <p className="text-[#888] text-xs sm:text-sm leading-relaxed max-w-xl">
-            <strong>Full Stack Developer con IA</strong> especializada en <strong>React</strong>, <strong>Node.js</strong> y <strong>Tailwind CSS</strong>. Integro soluciones de <strong>inteligencia artificial</strong> en productos reales, con diseño UI en <strong>Figma &amp; Stitch</strong> y foco en calidad y experiencia de usuario.
+            <strong>Full Stack Developer con IA</strong> especializada en <strong>frontend y backend</strong> (React, Node.js, Python) y <strong>Tailwind CSS</strong>. Integro soluciones de <strong>inteligencia artificial</strong> en productos reales, con diseño UI en <strong>Figma &amp; Stitch</strong> y foco en calidad y experiencia de usuario.
           </p>
 
           {/* Botones de acción (CTAs) */}
