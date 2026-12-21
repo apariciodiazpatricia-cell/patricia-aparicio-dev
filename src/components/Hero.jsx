@@ -138,13 +138,13 @@ export default function Hero({ onOpenAssistant }) {
           <div className="relative z-10 my-2">
             <style>{`
               @keyframes hudLaserScan {
-                0% { top: 0%; opacity: 0; }
-                15% { opacity: 0.9; }
-                85% { opacity: 0.9; }
-                100% { top: 100%; opacity: 0; }
+                0% { top: 8%; opacity: 0; }
+                15% { opacity: 0.35; }
+                85% { opacity: 0.35; }
+                100% { top: 92%; opacity: 0; }
               }
               .hud-laser-line {
-                animation: hudLaserScan 4s ease-in-out infinite;
+                animation: hudLaserScan 5s ease-in-out infinite;
               }
             `}</style>
 
@@ -166,7 +166,6 @@ export default function Hero({ onOpenAssistant }) {
               ></div>
 
               {/* ⚡ CAPA 2: Haz de Láser de Escáner que barre de arriba a abajo */}
-              <div className="absolute inset-x-1.5 h-1 bg-gradient-to-r from-transparent via-[#00FF66] to-transparent shadow-[0_0_15px_#00FF66] hud-laser-line pointer-events-none z-20"></div>
 
               {/* 📐 CAPA 3: Marcadores HUD en las cuatro esquinas (Visor táctico) */}
               <div className="absolute top-4 left-4 w-3.5 h-3.5 border-t-2 border-l-2 border-[#00FF66] pointer-events-none z-20"></div>
